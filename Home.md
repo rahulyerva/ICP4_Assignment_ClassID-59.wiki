@@ -20,9 +20,20 @@
 
 **Required Screenshots:**
 
-Login Page Screenshot:-
+Login Page Screenshot:
 
 ![](       ICP4_Assignment_ClassID-59/Screenshots/LoginPage.JPG     )
+
+Translate Page:
+
+![](       ICP4_Assignment_ClassID-59/Screenshots/Translate_xml.JPG     )
+
+Output Pages (English-Telugu):
+
+![](       ICP4_Assignment_ClassID-59/Screenshots/Hello_Telugu.JPG     )
+
+Output Pages (English - 
+
 
 
 
