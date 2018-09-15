@@ -1,8 +1,7 @@
 **ICP-4 - Assignment Class Id:- 59**
 
 **Course:** Advanced Software Engineering
-
-**Professor:**Yugyung Lee
+**Professor:** Yugyung Lee
 
 **TA:** 
 1.Ruthvic Punyamurtula
@@ -20,6 +19,11 @@
 **Approach:** First , we need to create Key & Value pairs in order to append different languages and their codes respectively. Then a function is created which takes the input in text format and converts it to desired language. Then a drop-down is created to select the language for this , we use spinners and configure spinners adapters. Finally, a signout button is created on the translate page.
 
 **Required Screenshots:**
+
+Login Page Screenshot:-
+
+![](       ICP4_Assignment_ClassID-59/Screenshots/LoginPage.JPG     )
+
 
 
 **Code Explanation:**
