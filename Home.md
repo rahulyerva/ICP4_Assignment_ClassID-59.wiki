@@ -1,6 +1,7 @@
 **ICP-4 - Assignment Class Id:- 59**
 
 **Course:** Advanced Software Engineering
+
 **Professor:** Yugyung Lee
 
 **TA:** 
@@ -22,19 +23,35 @@
 
 Login Page Screenshot:
 
-![](       ICP4_Assignment_ClassID-59/Screenshots/LoginPage.JPG     )
+![](https://github.com/rahulyerva/ICP4_Assignment_ClassID-59/blob/master/Screenshots/LoginPage.JPG)
 
 Translate Page:
 
-![](       ICP4_Assignment_ClassID-59/Screenshots/Translate_xml.JPG     )
+![](https://github.com/rahulyerva/ICP4_Assignment_ClassID-59/blob/master/Screenshots/Translate_xml.JPG)
 
 Output Pages (English-Telugu):
 
-![](       ICP4_Assignment_ClassID-59/Screenshots/Hello_Telugu.JPG     )
+![](https://github.com/rahulyerva/ICP4_Assignment_ClassID-59/blob/master/Screenshots/Hello_Telugu.JPG)
 
-Output Pages (English - 
+Output Pages (English - Urdu):
+
+![](https://github.com/rahulyerva/ICP4_Assignment_ClassID-59/blob/master/Screenshots/Hello_Urdu.JPG)
 
 
 
 
 **Code Explanation:**
+
+![](https://github.com/rahulyerva/ICP4_Assignment_ClassID-59/blob/master/Screenshots/KeyValue_Pairs.JPG)
+
+We used spinners class and configured spinners adapters for getting dropdown.
+
+![](https://github.com/rahulyerva/ICP4_Assignment_ClassID-59/blob/master/Screenshots/Adding_LanguageCode.JPG)
+
+Here I have added source text and langcode in the getURL()
+
+![](https://github.com/rahulyerva/ICP4_Assignment_ClassID-59/blob/master/Screenshots/Function.JPG)
+
+Here we have defined a function which takes the input from the dropbox and gives the respective code of the language.
+
+
