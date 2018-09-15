@@ -54,4 +54,24 @@ Here I have added source text and langcode in the getURL()
 
 Here we have defined a function which takes the input from the dropbox and gives the respective code of the language.
 
+Team mate:- https://github.com/kaphc/CS5551_ASE_ICP/wiki/ICP-4
 
+**Bonus Questions:-**
+
+**1.)Differentiate –Linear, Framed, Relative & Constrained layouts**
+
+Linear Layouts:- Here we align views one after one sequentially either horizontally or vertically.
+
+Framed Layouts:- is a view frame to display an object.
+
+Constrained Layout:- It is similar to framed layout, but differs in functionality amongst its child views.
+
+**2.)Differentiate –implicit and explicit intent?**
+
+Implicit intent:- this component is used when we want to communicate between different applications.
+
+Explicit intent:- this component is used when we want to communicate activities in the same application.
+
+**3.)Do the android apps have main() –Justify your answer in either  case**
+
+There is no main function in android as we have in java and other programming languages, but we need to specify the main activity in the manifest module.If not the griddle will not know where to start the application.
